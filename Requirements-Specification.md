@@ -30,6 +30,7 @@ System requires ability to add and remove printers from supply
 System requires ability to add cartridges against a printer
 System requires ability to change cartridge prices
 System requires statistical data relating to printing
+System requires function to be run to log cartridge after ticket closure *NEW*
  
  
 
