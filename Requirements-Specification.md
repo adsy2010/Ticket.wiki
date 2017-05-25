@@ -1,36 +1,36 @@
 # Requirements Specification
  
 ## Basics
-System must be capable of logging calls for support
-System must be capable of viewing open and closed calls
-System must be able to handle printers and cartridges
+* System must be capable of logging calls for support
+* System must be capable of viewing open and closed calls
+* System must be able to handle printers and cartridges
  
 ## Administration
-System should have an administration console
-System will have ability to manage and log for multiple desks from a single interface
-System should have identification (logo and descriptors) for each service desk
+* System should have an administration console
+* System will have ability to manage and log for multiple desks from a single interface
+* System should have identification (logo and descriptors) for each service desk
  
 ## Users
-System should make authorising users for being assigned jobs simple and easy
-System should allow for easy changes to colours for authorised users
+* System should make authorising users for being assigned jobs simple and easy
+* System should allow for easy changes to colours for authorised users
  
 ## Statistics
-System should have statistical analysis
-System requires date range searching for statistical purposes
-System desires a pie chart for statistics
+* System should have statistical analysis
+* System requires date range searching for statistical purposes
+* System desires a pie chart for statistics
  
 ## Misc
-System desires modifiable column view for calls - not implemented
-System requires updated job completion reasons
-System requires updated job log reasons
-System requires updated user detection for logging
+* System desires modifiable column view for calls - not implemented
+* System requires updated job completion reasons
+* System requires updated job log reasons
+* System requires updated user detection for logging
  
 ## Print System
-System requires ability to add and remove printers from supply
-System requires ability to add cartridges against a printer
-System requires ability to change cartridge prices
-System requires statistical data relating to printing
-System requires function to be run to log cartridge after ticket closure *NEW*
+* System requires ability to add and remove printers from supply
+* System requires ability to add cartridges against a printer
+* System requires ability to change cartridge prices
+* System requires statistical data relating to printing
+* System requires function to be run to log cartridge after ticket closure *NEW*
  
  
 
